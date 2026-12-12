@@ -7,5 +7,4 @@ out
 # Brand deck — reference material, not a site asset. Anything under public/ is
 # served at a public URL, so this must not ship with the build.
 public/*.pdf
-.env
-.env.local
+config.bat
